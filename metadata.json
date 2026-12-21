@@ -1,5 +1,5 @@
 {
-  "name": "NekoPocket",
+  "name": "KittyPocket",
   "description": "Retro Tamagotchi-style pixel-art cat virtual pet PWA with real-time care, offline progression, alternating mini-games, and synthesized 8-bit audio.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -1,5 +1,5 @@
 /**
- * NekoPocket — Pure Vanilla ES6+ Virtual Cat PWA
+ * KittyPocket — Pure Vanilla ES6+ Virtual Cat PWA
  * Procedural pixel-art sprites, real-time & offline progression,
  * alternating 10s mini-games, Web Audio 8-bit synth, and offline PWA support.
  */
@@ -1950,7 +1950,7 @@ btnTodoExport.addEventListener('click', () => {
     return;
   }
   const payload = {
-    app: 'NekoPocket',
+    app: 'KittyPocket',
     version: 1,
     exportedAt: new Date().toISOString(),
     todos,
