@@ -2132,7 +2132,7 @@ if ('serviceWorker' in navigator) {
       return;
     }
 
-    navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(() => {});
+    navigator.serviceWorker.register('/KittyPocket/sw.js', { updateViaCache: 'none' }).catch(() => {});
   });
 }
 

@@ -1,10 +1,10 @@
 {
-  "id": "/",
+  "id": "/KittyPocket/",
   "name": "KittyPocket — Retro Pixel Cat",
   "short_name": "KittyPocket",
   "description": "A retro Tamagotchi-style pixel-art cat virtual pet you can care for offline.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/KittyPocket/",
+  "scope": "/KittyPocket/",
   "display": "standalone",
   "orientation": "portrait",
   "theme_color": "#F4EFE3",
@@ -12,19 +12,19 @@
   "categories": ["games", "entertainment"],
   "icons": [
     {
-      "src": "/pwa-192x192.png",
+      "src": "/KittyPocket/pwa-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa-512x512.png",
+      "src": "/KittyPocket/pwa-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa-maskable-512x512.png",
+      "src": "/KittyPocket/pwa-maskable-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

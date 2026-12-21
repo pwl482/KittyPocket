@@ -1,13 +1,15 @@
-const CACHE_NAME = 'nekopocket-cache-v4';
+const CACHE_NAME = 'nekopocket-cache-v5';
+
+const BASE_PATH = new URL(self.registration.scope).pathname;
 const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/icon.svg',
-  '/apple-touch-icon.png',
-  '/pwa-192x192.png',
-  '/pwa-512x512.png',
-  '/pwa-maskable-512x512.png',
+  BASE_PATH,
+  `${BASE_PATH}index.html`,
+  `${BASE_PATH}manifest.json`,
+  `${BASE_PATH}icon.svg`,
+  `${BASE_PATH}apple-touch-icon.png`,
+  `${BASE_PATH}pwa-192x192.png`,
+  `${BASE_PATH}pwa-512x512.png`,
+  `${BASE_PATH}pwa-maskable-512x512.png`,
 ];
 
 const IS_DEV_HOST =
@@ -68,13 +70,13 @@ self.addEventListener('install', (event) => {
 
       // Optional static-host stylesheet & script (only cached when served with true MIME types)
       await Promise.allSettled([
-        fetch('/style.css', { cache: 'reload', headers: { Accept: 'text/css,*/*;q=0.1' } })
+        fetch('${BASE_PATH}style.css', { cache: 'reload', headers: { Accept: 'text/css,*/*;q=0.1' } })
           .then((res) => {
             const ct = ((res && res.headers.get('content-type')) || '').toLowerCase();
             if (res && res.ok && ct.includes('text/css')) return cache.put('/style.css', res);
           })
           .catch(() => {}),
-        fetch('/app.js', { cache: 'reload' })
+        fetch('${BASE_PATH}app.js', { cache: 'reload' })
           .then((res) => {
             const ct = ((res && res.headers.get('content-type')) || '').toLowerCase();
             if (res && res.ok && ct.includes('javascript')) return cache.put('/app.js', res);
@@ -131,7 +133,7 @@ self.addEventListener('fetch', (event) => {
           }
           return networkResponse;
         })
-        .catch(() => caches.match(request).then((hit) => hit || caches.match('/index.html') || caches.match('/')))
+        .catch(() => caches.match(request).then((hit) => hit || caches.match('${BASE_PATH}index.html') || caches.match('/')))
     );
     return;
   }
