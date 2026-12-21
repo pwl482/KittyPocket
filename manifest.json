@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "NekoPocket — Retro Pixel Cat",
+  "short_name": "NekoPocket",
+  "description": "A retro Tamagotchi-style pixel-art cat virtual pet you can care for offline.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#F4EFE3",
+  "background_color": "#F4EFE3",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23F4EFE3'/%3E%3Crect x='1' y='1' width='14' height='13' fill='%232D3226'/%3E%3Crect x='2' y='2' width='12' height='11' fill='%23A4B082'/%3E%3Crect x='4' y='3' width='2' height='2' fill='%231E2914'/%3E%3Crect x='10' y='3' width='2' height='2' fill='%231E2914'/%3E%3Crect x='3' y='5' width='10' height='6' fill='%231E2914'/%3E%3Crect x='5' y='7' width='1' height='2' fill='%23F4F7E8'/%3E%3Crect x='10' y='7' width='1' height='2' fill='%23F4F7E8'/%3E%3Crect x='7' y='10' width='2' height='1' fill='%23D95D43'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
