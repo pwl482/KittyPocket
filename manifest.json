@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "NekoPocket — Retro Pixel Cat",
-  "short_name": "NekoPocket",
+  "name": "KittyPocket — Retro Pixel Cat",
+  "short_name": "KittyPocket",
   "description": "A retro Tamagotchi-style pixel-art cat virtual pet you can care for offline.",
   "start_url": "/",
   "scope": "/",
